@@ -6,4 +6,4 @@
 - <http://blog.protoneer.co.nz/arduino-cnc-shield/>
 
 ## CNC-Software
-- GCode-Parser and CNC milling controller [GRBL](https://github.com/grbl/grbl)
+- GCode-Parser and CNC milling controller: [GRBL](https://github.com/grbl/grbl)
