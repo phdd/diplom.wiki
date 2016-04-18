@@ -10,3 +10,7 @@
 
 ## Software
 - GCode-Parser and CNC milling controller: [GRBL](https://github.com/grbl/grbl)
+
+# Meta
+
+- Req. Engineering und Systementwurf: <https://sewiki.iai.uni-bonn.de/teaching/lectures/se/2015/folien/start>
