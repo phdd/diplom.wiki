@@ -5,6 +5,9 @@
 - <http://www.instructables.com/id/Raspberry-Pi-Alamode-CNC-Controller/>
 - <http://der-frickler.net/technik/frickelfraese>
 
+## TinyG
+- <https://github.com/synthetos/TinyG/wiki>
+
 ## Shields
 - <http://blog.protoneer.co.nz/arduino-cnc-shield/>
 
